@@ -11421,3 +11421,7 @@
 {"id": "2e589953e8c733d2", "model": "ProsusAI/finbert", "neg": 0.009, "neu": 0.8411, "pos": 0.1499, "score": 0.1409}
 {"id": "4eb342dd97867cc1", "model": "ProsusAI/finbert", "neg": 0.0115, "neu": 0.6953, "pos": 0.2932, "score": 0.2817}
 {"id": "dff0503a7dd8937f", "model": "ProsusAI/finbert", "neg": 0.0094, "neu": 0.7807, "pos": 0.21, "score": 0.2006}
+{"id": "0066bed1a28210bc", "model": "ProsusAI/finbert", "neg": 0.014, "neu": 0.924, "pos": 0.062, "score": 0.0479}
+{"id": "c3f40d048893b9d9", "model": "ProsusAI/finbert", "neg": 0.0106, "neu": 0.2594, "pos": 0.73, "score": 0.7194}
+{"id": "d4908159bc262701", "model": "ProsusAI/finbert", "neg": 0.0093, "neu": 0.7635, "pos": 0.2272, "score": 0.2179}
+{"id": "644226c0d1619271", "model": "ProsusAI/finbert", "neg": 0.0107, "neu": 0.6207, "pos": 0.3686, "score": 0.3579}
