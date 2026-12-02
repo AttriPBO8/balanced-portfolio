@@ -9,8 +9,8 @@
           "rev_5d"
         ],
         "group": "momentum",
-        "ic_drop": -0.014061,
-        "ic_without": 0.01036
+        "ic_drop": -0.014972,
+        "ic_without": 0.007431
       },
       {
         "features": [
@@ -19,8 +19,8 @@
           "beta_126d"
         ],
         "group": "volatility_beta",
-        "ic_drop": 0.011431,
-        "ic_without": -0.015132
+        "ic_drop": 0.009755,
+        "ic_without": -0.017296
       },
       {
         "features": [
@@ -29,8 +29,8 @@
           "rsi_14"
         ],
         "group": "technical",
-        "ic_drop": 0.000555,
-        "ic_without": -0.004257
+        "ic_drop": -0.000525,
+        "ic_without": -0.007016
       },
       {
         "features": [
@@ -40,16 +40,16 @@
         ],
         "group": "earnings_t3",
         "ic_drop": 0.0,
-        "ic_without": -0.003701
+        "ic_without": -0.007541
       }
     ],
-    "ic_all": -0.003701
+    "ic_all": -0.007541
   },
-  "actions_frozen": 399,
+  "actions_frozen": 315,
   "baseline_trades": 25,
   "benchmark": "XIC.TO",
   "caveat": "Backtest: survivorship-biased universe (today's TSX-Core list plus a manual delisting log), Yahoo's current consensus for earnings surprise, no point-in-time fundamentals. Treat as optimistic.",
-  "config_hash": "9061aa9abacdbefdfcbbcb2d07c2bf58024c04c71dbe4974ca6e6d3fe0ebed0f",
+  "config_hash": "71fbfee6ca3b09fbbbbbe8c579a9c1498f76a5dc0e2635ed742c1e3b0401759c",
   "costs": {
     "half_spread_bps": 10,
     "per_trade_cad": 9.95
@@ -57,17 +57,17 @@
   "data_mode": "live",
   "delisting_events": [],
   "dsr": {
-    "T": 254,
-    "dsr": 0.750086,
-    "kurtosis": 4.927596,
+    "T": 255,
+    "dsr": 0.805713,
+    "kurtosis": 5.178165,
     "n_trials": 18,
-    "skew": -0.468241,
-    "sr0_periodic": 0.033753,
-    "sr_periodic": 0.077054
+    "skew": -0.561004,
+    "sr0_periodic": 0.032579,
+    "sr_periodic": 0.088216
   },
-  "end": "2026-11-21",
-  "generated_utc": "2026-11-27T01:58:30Z",
-  "git_sha": "b8f9350f68c653f27131247ac03c65b6e65d3da2",
+  "end": "2026-11-28",
+  "generated_utc": "2026-12-02T16:09:00Z",
+  "git_sha": "8ceebd5aca4b493d6de6eb59df51a8a83dd65703",
   "initial_cash": {
     "RRSP": 8000,
     "TFSA": 7000
@@ -77,49 +77,49 @@
     "TFSA": 0
   },
   "pbo": {
-    "median_logit": 1.029619,
+    "median_logit": 1.175688,
     "n_variants": 18,
-    "pbo": 0.230159,
+    "pbo": 0.333333,
     "splits": 252
   },
-  "runtime_seconds": 2125.8,
+  "runtime_seconds": 1325.2,
   "series": {
     "XIC.TO": {
-      "cagr": 0.098902,
+      "cagr": 0.109206,
       "max_drawdown": -0.166619,
-      "sharpe": 0.770654,
-      "total_return": 0.585148,
-      "vol": 0.134223,
-      "weeks": 254
+      "sharpe": 0.833051,
+      "total_return": 0.662392,
+      "vol": 0.135612,
+      "weeks": 255
     },
     "XIU.TO": {
-      "cagr": 0.094246,
+      "cagr": 0.102029,
       "max_drawdown": -0.164437,
-      "sharpe": 0.754532,
-      "total_return": 0.552607,
-      "vol": 0.130842,
-      "weeks": 254
+      "sharpe": 0.805125,
+      "total_return": 0.610305,
+      "vol": 0.131551,
+      "weeks": 255
     },
     "baseline": {
-      "cagr": 0.092364,
+      "cagr": 0.100593,
       "max_drawdown": -0.203725,
-      "sharpe": 0.645378,
-      "total_return": 0.539609,
-      "vol": 0.15576,
-      "weeks": 254
+      "sharpe": 0.691555,
+      "total_return": 0.600043,
+      "vol": 0.156364,
+      "weeks": 255
     },
     "callouts": {
-      "cagr": 0.066398,
-      "max_drawdown": -0.127272,
-      "sharpe": 0.555648,
-      "total_return": 0.368912,
-      "vol": 0.131297,
-      "weeks": 254
+      "cagr": 0.078312,
+      "max_drawdown": -0.160204,
+      "sharpe": 0.636133,
+      "total_return": 0.44735,
+      "vol": 0.132421,
+      "weeks": 255
     }
   },
   "skipped_weeks": [],
   "start": "2022-01-08",
-  "trades": 399,
+  "trades": 315,
   "validation": {
     "dsr": null,
     "embargo_days": 89,
@@ -141,25 +141,25 @@
     "folds": [
       {
         "holdout_regime": true,
-        "ic_blend": -0.043944,
-        "ic_m1": -0.0134,
-        "ic_m2": -0.069335,
-        "icir_blend": -0.177278,
-        "icir_m1": -0.057654,
-        "icir_m2": -0.289024,
+        "ic_blend": -0.05682,
+        "ic_m1": -0.026066,
+        "ic_m2": -0.076056,
+        "icir_blend": -0.243652,
+        "icir_m1": -0.119982,
+        "icir_m2": -0.317636,
         "scheme": "purged_holdout_both_sides",
         "test_dates": 53,
         "test_year": 2022,
-        "train_dates": 191
+        "train_dates": 192
       },
       {
         "holdout_regime": false,
-        "ic_blend": 0.044046,
-        "ic_m1": 0.041567,
-        "ic_m2": 0.03631,
-        "icir_blend": 0.249601,
-        "icir_m1": 0.334942,
-        "icir_m2": 0.14016,
+        "ic_blend": 0.051577,
+        "ic_m1": 0.05025,
+        "ic_m2": 0.036384,
+        "icir_blend": 0.290645,
+        "icir_m1": 0.386666,
+        "icir_m2": 0.140502,
         "scheme": "walk_forward",
         "test_dates": 52,
         "test_year": 2023,
@@ -167,12 +167,12 @@
       },
       {
         "holdout_regime": false,
-        "ic_blend": -0.016629,
-        "ic_m1": -0.016535,
-        "ic_m2": -0.00815,
-        "icir_blend": -0.089683,
-        "icir_m1": -0.101689,
-        "icir_m2": -0.037378,
+        "ic_blend": -0.014357,
+        "ic_m1": -0.012927,
+        "ic_m2": -0.008069,
+        "icir_blend": -0.079185,
+        "icir_m1": -0.081074,
+        "icir_m2": -0.037014,
         "scheme": "walk_forward",
         "test_dates": 52,
         "test_year": 2024,
@@ -180,12 +180,12 @@
       },
       {
         "holdout_regime": false,
-        "ic_blend": 0.023112,
-        "ic_m1": 0.045725,
-        "ic_m2": -0.002911,
-        "icir_blend": 0.14578,
-        "icir_m1": 0.365893,
-        "icir_m2": -0.014977,
+        "ic_blend": 0.019032,
+        "ic_m1": 0.038564,
+        "ic_m2": -0.002905,
+        "icir_blend": 0.123294,
+        "icir_m1": 0.325075,
+        "icir_m2": -0.014946,
         "scheme": "walk_forward",
         "test_dates": 52,
         "test_year": 2025,
@@ -193,27 +193,27 @@
       },
       {
         "holdout_regime": false,
-        "ic_blend": -0.035233,
-        "ic_m1": -0.002285,
-        "ic_m2": -0.086806,
-        "icir_blend": -0.1499,
-        "icir_m1": -0.013179,
-        "icir_m2": -0.300698,
+        "ic_blend": -0.050106,
+        "ic_m1": -0.015851,
+        "ic_m2": -0.098877,
+        "icir_blend": -0.208303,
+        "icir_m1": -0.087586,
+        "icir_m2": -0.337228,
         "scheme": "walk_forward",
-        "test_dates": 34,
+        "test_dates": 35,
         "test_year": 2026,
         "train_dates": 221
       }
     ],
     "label_horizon_days": 63,
     "mean_ic": {
-      "blend": -0.003701,
-      "m1": 0.011899,
-      "m2": -0.021865
+      "blend": -0.007541,
+      "m1": 0.008237,
+      "m2": -0.025288
     },
     "method": "purged_walk_forward_yearly",
     "pbo": null
   },
-  "verdict": "callouts vs naive baseline: behind by 17.1% over the backtest",
-  "weeks": 255
+  "verdict": "callouts vs naive baseline: behind by 15.3% over the backtest",
+  "weeks": 256
 }
