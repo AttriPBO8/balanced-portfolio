@@ -1,0 +1,251 @@
+{
+  "as_of_utc": "2026-12-05T21:20:47Z",
+  "blend_weights": {
+    "w_lgbm": 0.6,
+    "w_ridge": 0.4
+  },
+  "catchup_log": [],
+  "data_events": [],
+  "data_gap_count": 2,
+  "data_mode": "live",
+  "decision_date": "2026-12-05",
+  "delisting_log_hash": "7edc99af377d0212f614f1bbb728985c722f5a9be272ecddfe6d522ae7cc0894",
+  "feature_groups": {
+    "admitted": [
+      "price_momentum_vol",
+      "tier3_earnings_dividends"
+    ],
+    "candidates_shadow": [
+      "tier3_news_events (T3-6..T3-9, forward-only)"
+    ],
+    "news_gate": {
+      "admitted": false,
+      "evaluated_weeks": 3,
+      "group": "tier3_news_events",
+      "mean_ic_improvement_5d": -0.009589,
+      "required_weeks": 26,
+      "shadow_weeks": 3,
+      "status": "shadow",
+      "weight": 0.2
+    },
+    "not_built": [
+      "tier2_epu_gpr",
+      "tier4_sector_macro"
+    ],
+    "removed": []
+  },
+  "feature_set": {
+    "features": [
+      "mom_20d",
+      "mom_60d",
+      "mom_126d",
+      "rev_5d",
+      "vol_20d",
+      "vol_60d",
+      "dist_126d_high",
+      "dist_50dma",
+      "rsi_14",
+      "beta_126d",
+      "days_to_earnings",
+      "last_surprise",
+      "post_earn_drift_5d"
+    ],
+    "hash": "e3887731e2b8c85d3bfd92baf4219da1ac9c110c4c02ab32462e4ca5454c96db",
+    "version": "v2.0-core"
+  },
+  "git_sha": "2f3b3e87bb642275f29d2012072d6905c2299b80",
+  "macro_snapshot": {
+    "ca_us_2y_spread": -1.41,
+    "cpi_chg_1m": 0.003534,
+    "cpi_level": 170.4,
+    "goc_10y_chg_1m": 0.07,
+    "goc_10y_level": 3.84,
+    "goc_2y_chg_1m": 0.19,
+    "goc_2y_level": 3.45,
+    "policy_rate_chg_1m": 0.0,
+    "policy_rate_level": 2.5,
+    "unemployment_chg_1m": -0.044776,
+    "unemployment_level": 6.4,
+    "us_10y_chg_1m": 0.13,
+    "us_10y_level": 5.08,
+    "us_2y_chg_1m": 0.25,
+    "us_2y_level": 4.86,
+    "usdcad_chg_1m": 0.019437,
+    "usdcad_level": 1.4266,
+    "vix_chg_1m": -2.37,
+    "vix_level": 18.46,
+    "wti_chg_1m": -0.193752,
+    "wti_level": 86.72
+  },
+  "model_agreement_rank_corr": 0.490495,
+  "model_card_hash": "3080c9f8144eb6762eda515666c694c6ea66ff17843c3f5aaad4085327166f78",
+  "models": {
+    "M1": "LightGBM regressor on cross-sectional rank target",
+    "M10": "greedy selector",
+    "M2": "Ridge",
+    "M3": "GJR-GARCH(1,1) {'gjr_garch': 174, 'ewma_short_history': 1, 'ewma_no_convergence': 1}",
+    "M4": "HAR-RV (Garman-Klass)",
+    "M5": "gaussian_hmm",
+    "M6": "split conformal, vol-normalised",
+    "M7": "PELT (weekly), CUSUM (daily)",
+    "M8": "Ledoit-Wolf",
+    "M9": "TreeSHAP (LightGBM pred_contrib)"
+  },
+  "overrides_active": [
+    {
+      "detail": "stressed prob 1.00 > threshold; caution only: labels unchanged, new buys limited to Low-risk names",
+      "override": "regime_stressed",
+      "tickers": []
+    },
+    {
+      "detail": "fails liquidity floor -> High",
+      "override": "liquidity_floor",
+      "tickers": [
+        "ARX.TO",
+        "CVO.TO"
+      ]
+    },
+    {
+      "detail": "data gap in last 5 trading days -> High",
+      "override": "data_gap",
+      "tickers": [
+        "ARX.TO",
+        "TECH"
+      ]
+    }
+  ],
+  "params": {
+    "blend": {
+      "w_lgbm": 0.6,
+      "w_ridge": 0.4
+    },
+    "lgbm": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "min_child_samples": 50,
+      "n_estimators": 200,
+      "num_leaves": 15,
+      "subsample": 0.8,
+      "subsample_freq": 1
+    },
+    "ridge_alpha": 1.0
+  },
+  "price_source": "yfinance",
+  "regime": {
+    "calm_prob": 0.0,
+    "label": "stressed",
+    "method": "gaussian_hmm",
+    "stressed_prob": 1.0,
+    "weeks": 305
+  },
+  "run_id": "67bc1816-2c1e-5396-89d2-6cf6f53b3389",
+  "runtime_seconds_models": 12.2,
+  "seed": 42,
+  "sources_throttled": [],
+  "train_dates": 270,
+  "train_rows": 46698,
+  "validation": {
+    "dsr": null,
+    "embargo_days": 89,
+    "features": [
+      "mom_20d",
+      "mom_60d",
+      "mom_126d",
+      "rev_5d",
+      "vol_20d",
+      "vol_60d",
+      "dist_126d_high",
+      "dist_50dma",
+      "rsi_14",
+      "beta_126d",
+      "days_to_earnings",
+      "last_surprise",
+      "post_earn_drift_5d"
+    ],
+    "folds": [
+      {
+        "holdout_regime": true,
+        "ic_blend": 0.068626,
+        "ic_m1": 0.047128,
+        "ic_m2": 0.074249,
+        "icir_blend": 0.339671,
+        "icir_m1": 0.276773,
+        "icir_m2": 0.343639,
+        "scheme": "purged_holdout_both_sides",
+        "test_dates": 53,
+        "test_year": 2022,
+        "train_dates": 193
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": 0.028517,
+        "ic_m1": 0.006061,
+        "ic_m2": 0.054813,
+        "icir_blend": 0.260077,
+        "icir_m1": 0.05804,
+        "icir_m2": 0.421453,
+        "scheme": "walk_forward",
+        "test_dates": 52,
+        "test_year": 2023,
+        "train_dates": 65
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": 0.071737,
+        "ic_m1": 0.070411,
+        "ic_m2": 0.054157,
+        "icir_blend": 0.818093,
+        "icir_m1": 0.972155,
+        "icir_m2": 0.483015,
+        "scheme": "walk_forward",
+        "test_dates": 52,
+        "test_year": 2024,
+        "train_dates": 117
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": -0.009968,
+        "ic_m1": 0.006832,
+        "ic_m2": -0.035421,
+        "icir_blend": -0.073276,
+        "icir_m1": 0.061857,
+        "icir_m2": -0.231312,
+        "scheme": "walk_forward",
+        "test_dates": 52,
+        "test_year": 2025,
+        "train_dates": 169
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": 0.006193,
+        "ic_m1": 0.000917,
+        "ic_m2": 0.014304,
+        "icir_blend": 0.033322,
+        "icir_m1": 0.005867,
+        "icir_m2": 0.073263,
+        "scheme": "walk_forward",
+        "test_dates": 36,
+        "test_year": 2026,
+        "train_dates": 221
+      }
+    ],
+    "label_horizon_days": 63,
+    "mean_ic": {
+      "blend": 0.034918,
+      "m1": 0.028011,
+      "m2": 0.033774
+    },
+    "method": "purged_walk_forward_yearly",
+    "pbo": null
+  },
+  "versions": {
+    "arch": "7.2.0",
+    "hmmlearn": "0.3.3",
+    "lightgbm": "4.6.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "python": "3.11.18",
+    "ruptures": "v1.1.10",
+    "sklearn": "1.7.2"
+  }
+}
