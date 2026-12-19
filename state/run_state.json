@@ -2,7 +2,7 @@
   "first_run_date": "2026-11-19",
   "last_success": {
     "daily": "2026-12-18",
-    "weekly": "2026-12-12"
+    "weekly": "2026-12-19"
   },
   "version": 1,
   "weekly": {
@@ -29,6 +29,11 @@
     "2026-12-12": {
       "input_hash": "54338944a18b6e81c20faf4720181f5789cd932682764bae9a2ce7a4ef4e09ff",
       "run_id": "825daeb5-5e03-5f25-a24a-6e17e0b56b64",
+      "status": "published"
+    },
+    "2026-12-19": {
+      "input_hash": "9a7cf15ae72fd0e5f36d91406197481b89d38d93f5608ec143dad67ef1fd239d",
+      "run_id": "5c4997ce-ace2-5fed-8878-9438dc30a9ff",
       "status": "published"
     }
   }

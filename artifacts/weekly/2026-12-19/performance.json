@@ -1,0 +1,157 @@
+{
+  "actions_scored": 0,
+  "as_of_utc": "2026-12-19T17:41:42Z",
+  "benchmarks_since_start": {
+    "XIC.TO": 0.048542,
+    "XIU.TO": 0.039448
+  },
+  "decision_date": "2026-12-19",
+  "git_sha": "26728fd2d74960c75381b47a19c84d0e0f565105",
+  "hit_rate_as_if": null,
+  "live_replay": {
+    "nav": [
+      {
+        "XIC.TO": 15000.0,
+        "XIU.TO": 15000.0,
+        "baseline": 15000.0,
+        "callouts": 15000.0,
+        "date": "2026-11-21"
+      },
+      {
+        "XIC.TO": 15533.4,
+        "XIU.TO": 15411.37,
+        "baseline": 14995.94,
+        "callouts": 15000.0,
+        "date": "2026-11-26"
+      },
+      {
+        "XIC.TO": 15730.95,
+        "XIU.TO": 15557.43,
+        "baseline": 15038.02,
+        "callouts": 14969.08,
+        "date": "2026-11-28"
+      },
+      {
+        "XIC.TO": 16021.64,
+        "XIU.TO": 15786.96,
+        "baseline": 15168.98,
+        "callouts": 14813.34,
+        "date": "2026-12-05"
+      },
+      {
+        "XIC.TO": 15691.44,
+        "XIU.TO": 15465.02,
+        "baseline": 14942.97,
+        "callouts": 14368.21,
+        "date": "2026-12-12"
+      },
+      {
+        "XIC.TO": 15728.13,
+        "XIU.TO": 15500.8,
+        "baseline": 14905.43,
+        "callouts": 14429.4,
+        "date": "2026-12-19"
+      }
+    ],
+    "note": "As-if: follows every published ACTION callout with the backtest's starting cash; not your real account.",
+    "series": {
+      "XIC.TO": {
+        "cagr": null,
+        "max_drawdown": -0.02061,
+        "sharpe": null,
+        "total_return": 0.048542,
+        "vol": null,
+        "weeks": 5
+      },
+      "XIU.TO": {
+        "cagr": null,
+        "max_drawdown": -0.020393,
+        "sharpe": null,
+        "total_return": 0.033386,
+        "vol": null,
+        "weeks": 5
+      },
+      "baseline": {
+        "cagr": null,
+        "max_drawdown": -0.017374,
+        "sharpe": null,
+        "total_return": -0.006304,
+        "vol": null,
+        "weeks": 5
+      },
+      "callouts": {
+        "cagr": null,
+        "max_drawdown": -0.042119,
+        "sharpe": null,
+        "total_return": -0.03804,
+        "vol": null,
+        "weeks": 5
+      }
+    },
+    "start": "2026-11-21",
+    "weeks": 5
+  },
+  "low_confidence": false,
+  "model_card_hash": "0caed652841db7a4d1f4e030db03b0b5d010a15ea1091513dd242b62f410d7a0",
+  "naive_baseline": null,
+  "news": {
+    "at_utc": "2026-12-19T17:39:49Z",
+    "by_source": {
+      "newsfile": {
+        "items": 25,
+        "match_rate": 0.0,
+        "matched": 0
+      }
+    },
+    "collected": 25,
+    "new": 4
+  },
+  "news_gate": {
+    "admitted": false,
+    "evaluated_weeks": 5,
+    "group": "tier3_news_events",
+    "mean_ic_improvement_5d": 0.000126,
+    "required_weeks": 26,
+    "shadow_weeks": 5,
+    "status": "shadow",
+    "weight": 0.2
+  },
+  "notes": [
+    "Short-window IC is a diagnostic only.",
+    "Baseline comparison: see live_replay and the backtest report."
+  ],
+  "rank_ic_live": {
+    "ic_5d_12m": 0.229339,
+    "ic_5d_1w": 0.292463,
+    "ic_5d_3m": 0.229339,
+    "ic_5d_6m": 0.229339,
+    "ic_63d_12m": null,
+    "ic_63d_1w": null,
+    "ic_63d_3m": null,
+    "ic_63d_6m": null
+  },
+  "run_id": "5c4997ce-ace2-5fed-8878-9438dc30a9ff",
+  "validation_ic_blend": 0.037479,
+  "weekly_ic": [
+    {
+      "decision_date": "2026-11-21",
+      "ic_5d": 0.627064
+    },
+    {
+      "decision_date": "2026-11-26",
+      "ic_5d": 0.29089
+    },
+    {
+      "decision_date": "2026-11-28",
+      "ic_5d": 0.065246
+    },
+    {
+      "decision_date": "2026-12-05",
+      "ic_5d": -0.128966
+    },
+    {
+      "decision_date": "2026-12-12",
+      "ic_5d": 0.292463
+    }
+  ]
+}
