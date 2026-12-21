@@ -115,7 +115,9 @@ def test_real_owner_files_pass():
     root = Path(__file__).resolve().parents[1]
     pos = load_positions(root)
     assert not pos.duplicated(["ticker", "account_type"]).any()
-    assert {"AMZN", "DFUV", "IWP"} <= set(pos["ticker"])
+    assert any("." not in t for t in pos["ticker"])   # US listings (no .TO suffix) load too
+    from common.owner_inputs import load_portfolio
+    load_portfolio(root)                               # ledger, cash and positions agree
 
 
 def test_backtest_arguments():

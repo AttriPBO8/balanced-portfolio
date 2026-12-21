@@ -87,3 +87,10 @@ def test_cash_includes_ledger_movements_after_as_of(root):
     assert pf.available_cash("TFSA", dt.date(2026, 11, 14)) == pytest.approx(4250)
     # RRSP: 6000 - (800 + 9.95) + (820 - 9.95)
     assert pf.available_cash("RRSP", dt.date(2026, 11, 14)) == pytest.approx(6000 - 809.95 + 810.05)
+
+
+def test_cross_check_allows_selling_opening_shares():
+    t = _trades([["1", "2026-01-02", "TFSA", "X.TO", "BUY", 2, 10.0, 0.0],
+                 ["2", "2026-01-03", "TFSA", "X.TO", "SELL", 5, 12.0, 0.0]])
+    a = acb_from_ledger(t, opening_ok=True).set_index("ticker").loc["X.TO"]
+    assert a["quantity"] == 0 and a["acb_cad"] == 0

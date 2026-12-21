@@ -218,9 +218,13 @@ def load_contributions(root: Path, today: dt.date | None = None) -> pd.DataFrame
 
 # ---------------------------------------------------------------- ACB (§12.7)
 
-def acb_from_ledger(trades: pd.DataFrame) -> pd.DataFrame:
+def acb_from_ledger(trades: pd.DataFrame, opening_ok: bool = False) -> pd.DataFrame:
     """Average-cost ACB per (account, ticker). Fees are added to cost on buys and do not
-    change ACB per share on sells (they reduce proceeds instead)."""
+    change ACB per share on sells (they reduce proceeds instead).
+
+    opening_ok: a sell of more shares than the ledger has bought is a sale of opening shares
+    (held before the ledger started, so only in positions.csv). The ledger's own shares go
+    first and the rest is not tracked here, instead of raising."""
     state: dict[tuple[str, str], list[float]] = {}
     realised: dict[tuple[str, str], float] = {}
     for r in trades.itertuples(index=False):
@@ -230,12 +234,13 @@ def acb_from_ledger(trades: pd.DataFrame) -> pd.DataFrame:
             qty += r.quantity
             acb += r.quantity * r.price + r.fees
         else:
-            if r.quantity > qty + 1e-9:
+            if r.quantity > qty + 1e-9 and not opening_ok:
                 raise OwnerInputError(f"trades.csv: {r.trade_id} sells {r.quantity} {r.ticker} in {r.account_type} but only {qty} held")
+            sold = min(r.quantity, qty)
             per = acb / qty if qty else 0.0
-            realised[key] = realised.get(key, 0.0) + r.quantity * r.price - r.fees - per * r.quantity
-            acb -= per * r.quantity
-            qty -= r.quantity
+            realised[key] = realised.get(key, 0.0) + sold * r.price - r.fees * (sold / r.quantity) - per * sold
+            acb -= per * sold
+            qty -= sold
             if qty < 1e-9:
                 qty, acb = 0.0, 0.0
         state[key] = [qty, acb]
@@ -249,7 +254,7 @@ def cross_check(positions: pd.DataFrame, trades: pd.DataFrame) -> list[str]:
     """Warn (never fail) when positions.csv and the ledger disagree."""
     if trades.empty:
         return [] if positions.empty else ["ledger is empty; positions.csv taken as-is"]
-    led = acb_from_ledger(trades)
+    led = acb_from_ledger(trades, opening_ok=True)
     traded = set(zip(led["account_type"], led["ticker"]))
     led = led[led["quantity"] > 0]
     a = positions.groupby(["account_type", "ticker"])["quantity"].sum()
