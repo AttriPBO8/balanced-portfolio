@@ -101,3 +101,16 @@ def test_dashboard_confirm_link():
     assert q["title"] == ["Confirm trades 2026-11-21"]
     t, err = parse(q["body"][0], TODAY, 9.95, "2026-11-21")
     assert not err and [(x.side, x.ticker, x.quantity) for x in t] == [("BUY", "BMO.TO", 9)]
+
+
+def test_selling_opening_shares_not_in_the_ledger(root):
+    # Holdings entered in positions.csv before the ledger started can be sold through confirm.
+    p = root / "data/positions/positions.csv"
+    p.write_text(p.read_text() + "AMZN,RRSP,11,2400.00,2026-11-01\n")
+    t, err = parse("SELL RRSP AMZN 6 @ 257.69 fee 0", TODAY, 9.95, None, {"AMZN"})
+    assert not err
+    res = apply(root, t, 9)
+    assert res["ok"], res
+    pos = load_positions(root).set_index(["account_type", "ticker"])
+    assert pos.loc[("RRSP", "AMZN"), "quantity"] == 5
+    assert pos.loc[("RRSP", "AMZN"), "book_cost_acb_cad"] == pytest.approx(2400 * 5 / 11)
