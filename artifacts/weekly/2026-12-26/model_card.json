@@ -1,0 +1,244 @@
+{
+  "as_of_utc": "2026-12-26T18:20:13Z",
+  "blend_weights": {
+    "w_lgbm": 0.6,
+    "w_ridge": 0.4
+  },
+  "catchup_log": [],
+  "data_events": [],
+  "data_gap_count": 1,
+  "data_mode": "live",
+  "decision_date": "2026-12-26",
+  "delisting_log_hash": "7edc99af377d0212f614f1bbb728985c722f5a9be272ecddfe6d522ae7cc0894",
+  "feature_groups": {
+    "admitted": [
+      "price_momentum_vol",
+      "tier3_earnings_dividends"
+    ],
+    "candidates_shadow": [
+      "tier3_news_events (T3-6..T3-9, forward-only)"
+    ],
+    "news_gate": {
+      "admitted": false,
+      "evaluated_weeks": 5,
+      "group": "tier3_news_events",
+      "mean_ic_improvement_5d": 0.001796,
+      "required_weeks": 26,
+      "shadow_weeks": 7,
+      "status": "shadow",
+      "weight": 0.2
+    },
+    "not_built": [
+      "tier2_epu_gpr",
+      "tier4_sector_macro"
+    ],
+    "removed": []
+  },
+  "feature_set": {
+    "features": [
+      "mom_20d",
+      "mom_60d",
+      "mom_126d",
+      "rev_5d",
+      "vol_20d",
+      "vol_60d",
+      "dist_126d_high",
+      "dist_50dma",
+      "rsi_14",
+      "beta_126d",
+      "days_to_earnings",
+      "last_surprise",
+      "post_earn_drift_5d"
+    ],
+    "hash": "e3887731e2b8c85d3bfd92baf4219da1ac9c110c4c02ab32462e4ca5454c96db",
+    "version": "v2.0-core"
+  },
+  "git_sha": "7c2f4297d9600f5107f2b06750721851103e6853",
+  "macro_snapshot": {
+    "ca_us_2y_spread": -1.58,
+    "cpi_chg_1m": -0.004118,
+    "cpi_level": 169.3,
+    "goc_10y_chg_1m": 0.05,
+    "goc_10y_level": 3.73,
+    "goc_2y_chg_1m": 0.06,
+    "goc_2y_level": 3.27,
+    "policy_rate_chg_1m": 0.25,
+    "policy_rate_level": 2.75,
+    "unemployment_chg_1m": -0.044776,
+    "unemployment_level": 6.4,
+    "us_10y_chg_1m": 0.1,
+    "us_10y_level": 5.02,
+    "us_2y_chg_1m": 0.22,
+    "us_2y_level": 4.85,
+    "usdcad_chg_1m": 0.000557,
+    "usdcad_level": 1.4377,
+    "vix_chg_1m": -10.94,
+    "vix_level": 15.68,
+    "wti_chg_1m": -0.010846,
+    "wti_level": 86.64
+  },
+  "model_agreement_rank_corr": 0.452851,
+  "model_card_hash": "10e9fbf51e15920ef0b20d5e219e4c56789c2cdda718e05468fe04c963620559",
+  "models": {
+    "M1": "LightGBM regressor on cross-sectional rank target",
+    "M10": "greedy selector",
+    "M2": "Ridge",
+    "M3": "GJR-GARCH(1,1) {'gjr_garch': 172, 'ewma_short_history': 1}",
+    "M4": "HAR-RV (Garman-Klass)",
+    "M5": "gaussian_hmm",
+    "M6": "split conformal, vol-normalised",
+    "M7": "PELT (weekly), CUSUM (daily)",
+    "M8": "Ledoit-Wolf",
+    "M9": "TreeSHAP (LightGBM pred_contrib)"
+  },
+  "overrides_active": [
+    {
+      "detail": "fails liquidity floor -> High",
+      "override": "liquidity_floor",
+      "tickers": [
+        "ARX.TO"
+      ]
+    },
+    {
+      "detail": "data gap in last 5 trading days -> High",
+      "override": "data_gap",
+      "tickers": [
+        "ARX.TO"
+      ]
+    }
+  ],
+  "params": {
+    "blend": {
+      "w_lgbm": 0.6,
+      "w_ridge": 0.4
+    },
+    "lgbm": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "min_child_samples": 50,
+      "n_estimators": 200,
+      "num_leaves": 15,
+      "subsample": 0.8,
+      "subsample_freq": 1
+    },
+    "ridge_alpha": 1.0
+  },
+  "price_source": "yfinance",
+  "regime": {
+    "calm_prob": 0.6009,
+    "label": "neutral",
+    "method": "gaussian_hmm",
+    "stressed_prob": 0.3991,
+    "weeks": 308
+  },
+  "run_id": "f09ba196-6713-58e1-95da-f7de3d7aa222",
+  "runtime_seconds_models": 14.3,
+  "seed": 42,
+  "sources_throttled": [],
+  "train_dates": 273,
+  "train_rows": 46523,
+  "validation": {
+    "dsr": null,
+    "embargo_days": 89,
+    "features": [
+      "mom_20d",
+      "mom_60d",
+      "mom_126d",
+      "rev_5d",
+      "vol_20d",
+      "vol_60d",
+      "dist_126d_high",
+      "dist_50dma",
+      "rsi_14",
+      "beta_126d",
+      "days_to_earnings",
+      "last_surprise",
+      "post_earn_drift_5d"
+    ],
+    "folds": [
+      {
+        "holdout_regime": true,
+        "ic_blend": 0.033317,
+        "ic_m1": 0.019621,
+        "ic_m2": 0.048918,
+        "icir_blend": 0.220119,
+        "icir_m1": 0.168947,
+        "icir_m2": 0.273075,
+        "scheme": "purged_holdout_both_sides",
+        "test_dates": 53,
+        "test_year": 2022,
+        "train_dates": 196
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": 0.02463,
+        "ic_m1": 0.003264,
+        "ic_m2": 0.048654,
+        "icir_blend": 0.215286,
+        "icir_m1": 0.029056,
+        "icir_m2": 0.365566,
+        "scheme": "walk_forward",
+        "test_dates": 52,
+        "test_year": 2023,
+        "train_dates": 65
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": 0.051729,
+        "ic_m1": 0.064899,
+        "ic_m2": 0.014517,
+        "icir_blend": 0.426521,
+        "icir_m1": 0.566386,
+        "icir_m2": 0.133982,
+        "scheme": "walk_forward",
+        "test_dates": 52,
+        "test_year": 2024,
+        "train_dates": 117
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": -0.031102,
+        "ic_m1": -0.004276,
+        "ic_m2": -0.055145,
+        "icir_blend": -0.226824,
+        "icir_m1": -0.040699,
+        "icir_m2": -0.331295,
+        "scheme": "walk_forward",
+        "test_dates": 52,
+        "test_year": 2025,
+        "train_dates": 169
+      },
+      {
+        "holdout_regime": false,
+        "ic_blend": 0.028559,
+        "ic_m1": 0.002194,
+        "ic_m2": 0.056712,
+        "icir_blend": 0.177557,
+        "icir_m1": 0.020255,
+        "icir_m2": 0.273683,
+        "scheme": "walk_forward",
+        "test_dates": 39,
+        "test_year": 2026,
+        "train_dates": 221
+      }
+    ],
+    "label_horizon_days": 63,
+    "mean_ic": {
+      "blend": 0.021101,
+      "m1": 0.017934,
+      "m2": 0.021055
+    },
+    "method": "purged_walk_forward_yearly",
+    "pbo": null
+  },
+  "versions": {
+    "arch": "7.2.0",
+    "hmmlearn": "0.3.3",
+    "lightgbm": "4.6.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "python": "3.11.18",
+    "ruptures": "v1.1.10",
+    "sklearn": "1.7.2"
+  }
+}

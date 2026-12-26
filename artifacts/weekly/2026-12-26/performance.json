@@ -1,0 +1,177 @@
+{
+  "actions_scored": 0,
+  "as_of_utc": "2026-12-26T18:20:13Z",
+  "benchmarks_since_start": {
+    "XIC.TO": 0.070367,
+    "XIU.TO": 0.064235
+  },
+  "decision_date": "2026-12-26",
+  "git_sha": "7c2f4297d9600f5107f2b06750721851103e6853",
+  "hit_rate_as_if": null,
+  "live_replay": {
+    "nav": [
+      {
+        "XIC.TO": 15000.0,
+        "XIU.TO": 15000.0,
+        "baseline": 15000.0,
+        "callouts": 15000.0,
+        "date": "2026-11-21"
+      },
+      {
+        "XIC.TO": 15533.4,
+        "XIU.TO": 15411.37,
+        "baseline": 14995.94,
+        "callouts": 15000.0,
+        "date": "2026-11-26"
+      },
+      {
+        "XIC.TO": 15730.95,
+        "XIU.TO": 15557.43,
+        "baseline": 15038.02,
+        "callouts": 14969.08,
+        "date": "2026-11-28"
+      },
+      {
+        "XIC.TO": 16021.64,
+        "XIU.TO": 15786.96,
+        "baseline": 15168.98,
+        "callouts": 14813.34,
+        "date": "2026-12-05"
+      },
+      {
+        "XIC.TO": 15691.44,
+        "XIU.TO": 15465.02,
+        "baseline": 14942.97,
+        "callouts": 14368.21,
+        "date": "2026-12-12"
+      },
+      {
+        "XIC.TO": 15728.13,
+        "XIU.TO": 15500.8,
+        "baseline": 14905.43,
+        "callouts": 14429.4,
+        "date": "2026-12-19"
+      },
+      {
+        "XIC.TO": 15812.79,
+        "XIU.TO": 15572.34,
+        "baseline": 15063.63,
+        "callouts": 14529.26,
+        "date": "2026-12-21"
+      },
+      {
+        "XIC.TO": 16055.5,
+        "XIU.TO": 15870.43,
+        "baseline": 15357.88,
+        "callouts": 14681.77,
+        "date": "2026-12-26"
+      }
+    ],
+    "note": "As-if: follows every published ACTION callout with the backtest's starting cash; not your real account.",
+    "series": {
+      "XIC.TO": {
+        "cagr": null,
+        "max_drawdown": -0.02061,
+        "sharpe": null,
+        "total_return": 0.070367,
+        "vol": null,
+        "weeks": 7
+      },
+      "XIU.TO": {
+        "cagr": null,
+        "max_drawdown": -0.020393,
+        "sharpe": null,
+        "total_return": 0.058029,
+        "vol": null,
+        "weeks": 7
+      },
+      "baseline": {
+        "cagr": null,
+        "max_drawdown": -0.017374,
+        "sharpe": null,
+        "total_return": 0.023859,
+        "vol": null,
+        "weeks": 7
+      },
+      "callouts": {
+        "cagr": null,
+        "max_drawdown": -0.042119,
+        "sharpe": null,
+        "total_return": -0.021215,
+        "vol": null,
+        "weeks": 7
+      }
+    },
+    "start": "2026-11-21",
+    "weeks": 7
+  },
+  "low_confidence": false,
+  "model_card_hash": "10e9fbf51e15920ef0b20d5e219e4c56789c2cdda718e05468fe04c963620559",
+  "naive_baseline": null,
+  "news": {
+    "at_utc": "2026-12-26T18:07:07Z",
+    "by_source": {
+      "newsfile": {
+        "items": 25,
+        "match_rate": 0.0,
+        "matched": 0
+      }
+    },
+    "collected": 25,
+    "new": 6
+  },
+  "news_gate": {
+    "admitted": false,
+    "evaluated_weeks": 5,
+    "group": "tier3_news_events",
+    "mean_ic_improvement_5d": 0.001796,
+    "required_weeks": 26,
+    "shadow_weeks": 7,
+    "status": "shadow",
+    "weight": 0.2
+  },
+  "notes": [
+    "Short-window IC is a diagnostic only.",
+    "Baseline comparison: see live_replay and the backtest report."
+  ],
+  "rank_ic_live": {
+    "ic_5d_12m": 0.223314,
+    "ic_5d_1w": 0.287024,
+    "ic_5d_3m": 0.223314,
+    "ic_5d_6m": 0.223314,
+    "ic_63d_12m": null,
+    "ic_63d_1w": null,
+    "ic_63d_3m": null,
+    "ic_63d_6m": null
+  },
+  "run_id": "f09ba196-6713-58e1-95da-f7de3d7aa222",
+  "validation_ic_blend": 0.021101,
+  "weekly_ic": [
+    {
+      "decision_date": "2026-11-21",
+      "ic_5d": 0.627064
+    },
+    {
+      "decision_date": "2026-11-26",
+      "ic_5d": 0.341103
+    },
+    {
+      "decision_date": "2026-11-28",
+      "ic_5d": -0.004978
+    },
+    {
+      "decision_date": "2026-12-05",
+      "ic_5d": -0.133644
+    },
+    {
+      "decision_date": "2026-12-12",
+      "ic_5d": 0.287024
+    },
+    {
+      "decision_date": "2026-12-19"
+    },
+    {
+      "decision_date": "2026-12-21"
+    }
+  ]
+}
