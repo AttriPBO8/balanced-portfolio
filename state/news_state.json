@@ -70,20 +70,15 @@
     "X.TO": "2026-12-27"
   },
   "last_stats": {
-    "at_utc": "2026-12-27T17:27:22Z",
+    "at_utc": "2026-12-27T18:29:33Z",
     "by_source": {
-      "google_news": {
-        "items": 6539,
-        "match_rate": 1.0,
-        "matched": 6539
-      },
       "newsfile": {
         "items": 25,
         "match_rate": 0.0,
         "matched": 0
       }
     },
-    "collected": 6564,
-    "new": 190
+    "collected": 25,
+    "new": 9
   }
 }
