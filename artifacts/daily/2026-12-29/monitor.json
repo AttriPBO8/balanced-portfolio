@@ -1,0 +1,555 @@
+{
+  "as_of_utc": "2026-12-29T10:01:42Z",
+  "banners": [],
+  "computed_at_utc": "2026-12-29T09:59:52Z",
+  "data_gaps": {
+    "ABX.TO": 0,
+    "AEM.TO": 0,
+    "ALA.TO": 0,
+    "AQN.TO": 0,
+    "ARX.TO": 0,
+    "ATD.TO": 0,
+    "BAM.TO": 0,
+    "BCE.TO": 0,
+    "BMO.TO": 0,
+    "BN.TO": 0,
+    "BNS.TO": 0,
+    "CAE.TO": 0,
+    "CCL-B.TO": 0,
+    "CCO.TO": 0,
+    "CIGI.TO": 0,
+    "CM.TO": 0,
+    "CNQ.TO": 0,
+    "CNR.TO": 0,
+    "CP.TO": 0,
+    "CSU.TO": 0,
+    "CTC-A.TO": 0,
+    "CVE.TO": 0,
+    "DOL.TO": 0,
+    "DSG.TO": 0,
+    "EMA.TO": 0,
+    "ENB.TO": 0,
+    "FFH.TO": 0,
+    "FM.TO": 0,
+    "FNV.TO": 0,
+    "FSV.TO": 0,
+    "FTS.TO": 0,
+    "GIB-A.TO": 0,
+    "GIL.TO": 0,
+    "GWO.TO": 0,
+    "H.TO": 0,
+    "IFC.TO": 0,
+    "IMO.TO": 0,
+    "IVN.TO": 0,
+    "K.TO": 0,
+    "L.TO": 0,
+    "LSPD.TO": 0,
+    "LUN.TO": 0,
+    "MFC.TO": 0,
+    "MG.TO": 0,
+    "MRU.TO": 0,
+    "NA.TO": 0,
+    "NTR.TO": 0,
+    "OTEX.TO": 0,
+    "POW.TO": 0,
+    "PPL.TO": 0,
+    "QBR-B.TO": 0,
+    "QSR.TO": 0,
+    "RCI-B.TO": 0,
+    "RY.TO": 0,
+    "SAP.TO": 0,
+    "SHOP.TO": 0,
+    "SII.TO": 0,
+    "SIS.TO": 0,
+    "SLF.TO": 0,
+    "STN.TO": 0,
+    "SU.TO": 0,
+    "T.TO": 0,
+    "TD.TO": 0,
+    "TECK-B.TO": 0,
+    "TFII.TO": 0,
+    "TIH.TO": 0,
+    "TOU.TO": 0,
+    "TRP.TO": 0,
+    "WCN.TO": 0,
+    "WPM.TO": 0,
+    "WSP.TO": 0,
+    "X.TO": 0,
+    "XIC.TO": 0
+  },
+  "data_mode": "live",
+  "git_sha": "b153964242d1a7a8308470369917a4272ba1fd48",
+  "market_date": "2026-12-29",
+  "mode": "full",
+  "model_card_hash": "10e9fbf51e15920ef0b20d5e219e4c56789c2cdda718e05468fe04c963620559",
+  "new_structural_breaks": [],
+  "opportunity_flags": [],
+  "risk_label_changes": [
+    {
+      "from": "Low",
+      "ticker": "ALA.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "ATD.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "BAM.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "BCE.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "BMO.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "BN.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "BNS.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "CAE.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "CCL-B.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "CIGI.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "CM.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "CNQ.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "CNR.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "CP.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "CSU.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "CTC-A.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "CVE.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "CVX",
+      "to": "Moderate"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "DOL.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "DSG.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "EMA.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "ENB.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "EW",
+      "to": "Low"
+    },
+    {
+      "from": "Low",
+      "ticker": "FFH.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "FNV.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "FSV.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "FTS.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "GIB-A.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "GWO.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "H.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "IFC.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "IMO.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "L.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "LSPD.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "MFC.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "MG.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "MO",
+      "to": "Moderate"
+    },
+    {
+      "from": "Low",
+      "ticker": "MRU.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "MSI",
+      "to": "Low"
+    },
+    {
+      "from": "Low",
+      "ticker": "NA.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "NTR.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "OTEX.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "POW.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "PPL.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "QSR.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "RCI-B.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "SAP.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "SII.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "SIS.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "SLF.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "STN.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "SU.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "TIH.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "TOU.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "TRP.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "WCN.TO",
+      "to": "High"
+    },
+    {
+      "from": "Moderate",
+      "ticker": "WSP.TO",
+      "to": "High"
+    },
+    {
+      "from": "Low",
+      "ticker": "X.TO",
+      "to": "High"
+    }
+  ],
+  "run_id": "8eb338e7-e0ca-5fa1-9b56-40298f64584d",
+  "volatility": {
+    "A": 0.285,
+    "AAPL": 0.2076,
+    "ABBV": 0.1828,
+    "ABNB": 0.3395,
+    "ABX.TO": 0.4027,
+    "ACN": 0.4188,
+    "ADP": 0.2009,
+    "AEM.TO": 0.4365,
+    "AHR": 0.2286,
+    "AJG": 0.2285,
+    "ALA.TO": 0.2036,
+    "ALL": 0.23,
+    "ALLE": 0.224,
+    "AMGN": 0.2462,
+    "AMT": 0.227,
+    "AMZN": 0.3133,
+    "AQN.TO": 0.1429,
+    "ATD.TO": 0.2184,
+    "AWK": 0.1781,
+    "BAH": 0.4146,
+    "BAM.TO": 0.2771,
+    "BCE.TO": 0.1773,
+    "BDX": 0.2118,
+    "BMO.TO": 0.2162,
+    "BN.TO": 0.2844,
+    "BNS.TO": 0.1748,
+    "BR": 0.2542,
+    "BRK-B": 0.1491,
+    "CAE.TO": 0.2257,
+    "CAH": 0.2028,
+    "CB": 0.1574,
+    "CBOE": 0.2736,
+    "CCL-B.TO": 0.1837,
+    "CCO.TO": 0.4134,
+    "CHD": 0.1708,
+    "CHTR": 0.5986,
+    "CIGI.TO": 0.3426,
+    "CL": 0.1618,
+    "CLX": 0.3049,
+    "CM.TO": 0.2213,
+    "CMCSA": 0.3514,
+    "CME": 0.1697,
+    "CNQ.TO": 0.2948,
+    "CNR.TO": 0.179,
+    "COP": 0.2891,
+    "COR": 0.2158,
+    "COST": 0.1813,
+    "CP.TO": 0.2018,
+    "CPAY": 0.2866,
+    "CSU.TO": 0.3189,
+    "CTAS": 0.2289,
+    "CTC-A.TO": 0.2288,
+    "CVE.TO": 0.335,
+    "CVX": 0.2589,
+    "DG": 0.3125,
+    "DGX": 0.1793,
+    "DHR": 0.2683,
+    "DIS": 0.2221,
+    "DOL.TO": 0.2002,
+    "DPZ": 0.2091,
+    "DRI": 0.29,
+    "DSG.TO": 0.2712,
+    "DUK": 0.1344,
+    "ECL": 0.1925,
+    "ED": 0.1472,
+    "EL": 0.3417,
+    "EMA.TO": 0.1383,
+    "ENB.TO": 0.1781,
+    "EW": 0.1865,
+    "EXLS": 0.2519,
+    "EXPD": 0.2077,
+    "EXR": 0.1505,
+    "FFH.TO": 0.2396,
+    "FM.TO": 0.5294,
+    "FNV.TO": 0.3398,
+    "FOXA": 0.2939,
+    "FSV.TO": 0.209,
+    "FTS.TO": 0.1062,
+    "GD": 0.1904,
+    "GIB-A.TO": 0.1755,
+    "GIL.TO": 0.4295,
+    "GILD": 0.2758,
+    "GWO.TO": 0.2148,
+    "H.TO": 0.1391,
+    "HAS": 0.3578,
+    "HCA": 0.3033,
+    "IBM": 0.3631,
+    "ICE": 0.1868,
+    "IFC.TO": 0.1622,
+    "IMO.TO": 0.3439,
+    "IVN.TO": 0.4746,
+    "K.TO": 0.4307,
+    "KNSL": 0.2307,
+    "KO": 0.1352,
+    "KR": 0.2703,
+    "L.TO": 0.1673,
+    "LH": 0.1938,
+    "LLY": 0.2331,
+    "LMT": 0.265,
+    "LNG": 0.2995,
+    "LSPD.TO": 0.2986,
+    "LUN.TO": 0.4908,
+    "LYV": 0.2081,
+    "MA": 0.1983,
+    "MANH": 0.3199,
+    "MAR": 0.1943,
+    "MCD": 0.1798,
+    "MCK": 0.2153,
+    "MDT": 0.2343,
+    "MFC.TO": 0.2024,
+    "MG.TO": 0.3608,
+    "MO": 0.2153,
+    "MRSH": 0.1844,
+    "MRU.TO": 0.1461,
+    "MSCI": 0.2212,
+    "MSI": 0.1836,
+    "MTD": 0.2531,
+    "NA.TO": 0.1793,
+    "NDAQ": 0.2243,
+    "NOC": 0.2341,
+    "NTR.TO": 0.2231,
+    "OMC": 0.259,
+    "OTEX.TO": 0.2724,
+    "PCTY": 0.2553,
+    "PG": 0.1431,
+    "POW.TO": 0.2076,
+    "PPL.TO": 0.2183,
+    "PYPL": 0.2805,
+    "QBR-B.TO": 0.4363,
+    "QSR.TO": 0.2031,
+    "RCI-B.TO": 0.227,
+    "REGN": 0.2847,
+    "ROP": 0.2407,
+    "RSG": 0.1487,
+    "RTX": 0.2182,
+    "RY.TO": 0.1661,
+    "SAP.TO": 0.1627,
+    "SHOP.TO": 0.5423,
+    "SII.TO": 0.3816,
+    "SIS.TO": 0.2284,
+    "SLF.TO": 0.2,
+    "SN": 0.4481,
+    "SPGI": 0.2245,
+    "STN.TO": 0.3106,
+    "SU.TO": 0.2936,
+    "T.TO": 0.4103,
+    "TD.TO": 0.1947,
+    "TECK-B.TO": 0.5415,
+    "TFII.TO": 0.3646,
+    "THC": 0.2937,
+    "TIH.TO": 0.3102,
+    "TMO": 0.2995,
+    "TOU.TO": 0.223,
+    "TRP.TO": 0.2131,
+    "TRV": 0.1893,
+    "TSN": 0.2297,
+    "TYL": 0.2378,
+    "ULTA": 0.3552,
+    "V": 0.1991,
+    "VLTO": 0.1833,
+    "VRSN": 0.2253,
+    "WAT": 0.2815,
+    "WCN.TO": 0.2358,
+    "WELL": 0.1826,
+    "WM": 0.1509,
+    "WMT": 0.1797,
+    "WPM.TO": 0.4535,
+    "WSP.TO": 0.3072,
+    "WTRG": 0.1776,
+    "WTW": 0.2261,
+    "X.TO": 0.1817,
+    "YUM": 0.2065
+  },
+  "weekly_reference": "2026-12-26"
+}
